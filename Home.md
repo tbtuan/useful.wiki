@@ -7,8 +7,7 @@
 ```text
 ---
 title: 'Title'
-metaTitle: 'Name'
-metaDescription: 'Description'
+description: 'Description'
 date: YYYY-MM-DD
 ---
 ```
