@@ -1,5 +1,9 @@
 # Welcome to the useful wiki!
 
+## Example page
+
+[/useful - Example](https://useful.web.app/example)
+
 ## Markdown structure
 
 ### Frontmatter
